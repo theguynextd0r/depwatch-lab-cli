@@ -19,7 +19,7 @@
   "homepage": "https://github.com/theguynextd0r/depwatch-lab-cli#readme",
   "dependencies": {
     "axios": "0.21.0",
-    "node-fetch": "2.6.0",
+    "node-fetch": "2.6.7",
     "semver": "5.7.1"
   }
 }
